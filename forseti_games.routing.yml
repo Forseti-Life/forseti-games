@@ -2,7 +2,7 @@ forseti_games.home:
   path: '/games'
   defaults:
     _controller: '\Drupal\forseti_games\Controller\GameController::home'
-    _title: 'Forseti Games'
+    _title: 'Games'
   requirements:
     _user_is_logged_in: 'TRUE'
 
