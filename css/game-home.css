@@ -79,6 +79,10 @@
   color: #e74c3c;
 }
 
+.game-difficulty.external {
+  color: #2980b9;
+}
+
 .game-card-content {
   padding: 1.5rem;
 }
@@ -125,6 +129,11 @@
 
 .game-play-button:hover {
   opacity: 0.9;
+}
+
+.game-card-image--logo img {
+  object-fit: contain;
+  padding: 1rem;
 }
 
 .games-footer {
