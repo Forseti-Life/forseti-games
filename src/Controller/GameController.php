@@ -28,7 +28,7 @@ class GameController extends ControllerBase {
         'title' => 'DungeonCrawler',
         'description' => 'Jump into the full DungeonCrawler experience on its dedicated website.',
         'image' => '/modules/custom/forseti_games/images/dungeoncrawler-logo.png',
-        'url' => 'https://dungeoncrawler.life',
+        'url' => 'https://dungeoncrawler.forseti.life',
         'difficulty' => 'External',
         'plays' => NULL,
         'external' => TRUE,
